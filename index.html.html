@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LabProject - صفحة تجريبية</title>
+  <style>
+    /* تنسيقات بسيطة */
+    :root{ --accent:#0b84ff; --bg:#f7f9fc; --card:#ffffff; }
+    body{
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg);
+      color:#111;
+      margin:0;
+      padding:20px;
+      direction: rtl;
+    }
+    .container{
+      max-width:900px;
+      margin:24px auto;
+      background:var(--card);
+      padding:20px;
+      border-radius:12px;
+      box-shadow: 0 6px 18px rgba(10,20,30,0.06);
+    }
+    header h1{ margin:0 0 6px 0; font-size:24px; color:var(--accent); }
+    p.lead{ margin:6px 0 18px 0; line-height:1.6; }
+    .buttons a{
+      display:inline-block;
+      margin:6px 6px 0 0;
+      padding:8px 14px;
+      border-radius:8px;
+      text-decoration:none;
+      background:var(--accent);
+      color:#fff;
+      font-weight:600;
+    }
+    code{ background:#f0f4f8; padding:3px 6px; border-radius:6px; font-family:monospace; }
+    footer{ margin-top:18px; font-size:13px; color:#666; }
+    .meta{ margin-top:12px; padding:10px; background:#fbfdff; border-radius:8px; color:#444; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>LabProject — صفحة تجريبية</h1>
+      <p class="lead">هذه صفحة HTML جاهزة للاستخدام كمثال لمشروعك. عدّلي المحتوى كما تحبين ثم احفظي الملف باسم <code>index.html</code>.</p>
+    </header>
+
+    <section>
+      <h2>حول المشروع</h2>
+      <p>هنا توضيح مختصر عن المشروع: <strong>نظام نقل ذكي للطالبات</strong> — صفحة عرض أولية تعرض معلومات عامة وروابط للأقسام.</p>
+
+      <div class="meta">
+        <strong>المزايا الموجودة في هذه الصفحة:</strong>
+        <ul>
+          <li>تصميم بسيط يستجيب للشاشات (responsive).</li>
+          <li>جزء لعرض العناوين والوصلات.</li>
+          <li>تعليقات داخل الكود لسهولة التعديل.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section style="margin-top:18px;">
+      <h2>روابط مفيدة</h2>
+      <div class="buttons">
+        <a href="#features">المميزات</a>
+        <a href="#contact">تواصل</a>
+      </div>
+    </section>
+
+    <section id="features" style="margin-top:18px;">
+      <h2>المميزات</h2>
+      <ol>
+        <li>تسجيل دخول المستخدمين.</li>
+        <li>عرض الجدول الزمني للرحلات.</li>
+        <li>إشعارات عند اقتراب المركبة.</li>
+      </ol>
+    </section>
+
+    <section id="contact" style="margin-top:18px;">
+      <h2>تواصل</h2>
+      <p>للتواصل: <code>example@mail.com</code> — استبدلي البريد بحسب الحاجة.</p>
+    </section>
+
+    <footer>
+      <p>حفظ الملف: <code>index.html</code> — ثم ضعيه داخل مجلد <code>LabProject</code> واعملي:</p>
+      <pre style="background:#fff;border-radius:6px;padding:10px;">git add index.html
+git commit -m "Add index.html"
+git push</pre>
+    </footer>
+  </div>
+</body>
+</html>
